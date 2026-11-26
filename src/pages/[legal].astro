@@ -13,6 +13,7 @@ const TITRES: Record<string, string> = {
   confidentialite: "Politique de confidentialité",
   cgu: "Conditions d'utilisation",
   "mentions-legales": "Mentions légales",
+  "licences-tierces": "Licences tierces",
 };
 
 export async function getStaticPaths() {
@@ -26,6 +27,7 @@ const DESCRIPTIONS: Record<string, string> = {
   confidentialite: "Quelles données Braiz collecte, pourquoi, qui y a accès et combien de temps elles sont conservées.",
   cgu: "Les conditions d'utilisation de Braiz, l'application qui partage les dépenses entre amis.",
   "mentions-legales": "Éditeur, hébergement et contact du site getbraiz.com et de l'application Braiz.",
+  "licences-tierces": "Les composants tiers de l'application Braiz, leur licence et leurs titulaires de droits.",
 };
 
 const { page } = Astro.props;

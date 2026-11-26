@@ -1,0 +1,530 @@
+{
+  "versionNative": "5",
+  "verifieeLe": "2026-11-26",
+  "commentaire": "Liste tenue à la main de ce que l'app livre sans paquet npm visible dans le bundle ni dans l'autolinking : ressources et code recopiés, code natif. Remplie le 26/11/2026 d'après une mesure (Podfile.lock et podspecs, dépendances Gradle de release et leurs POM, bibliothèques de Skia, fichiers de licence des projets d'origine). À revérifier à chaque changement de runtimeVersion.",
+  "composants": [
+    {
+      "composant": "Phosphor Icons",
+      "version": "2.1.1",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) 2023 Phosphor Icons",
+      "usage": "icônes dessinées dans les médailles des trophées",
+      "plateformes": "iOS et Android",
+      "groupe": "recopie"
+    },
+    {
+      "composant": "country-flag-icons",
+      "version": "1.6.20",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) 2020 @catamphetamine <purecatamphetamine@gmail.com>",
+      "usage": "drapeaux des pays de l'IBAN",
+      "plateformes": "iOS et Android",
+      "marqueur": "country-flag-icons",
+      "groupe": "recopie"
+    },
+    {
+      "composant": "Feather",
+      "version": "4.29.2",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) 2013-2023 Cole Bemis",
+      "usage": "icônes de l'interface (tracés repris)",
+      "plateformes": "iOS et Android",
+      "groupe": "recopie"
+    },
+    {
+      "composant": "Lucide",
+      "version": "0.460.0",
+      "licence": "ISC",
+      "titulaire": "Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.",
+      "usage": "icônes de l'interface (tracés repris)",
+      "plateformes": "iOS et Android",
+      "groupe": "recopie"
+    },
+    {
+      "composant": "Font Awesome Free, icône « apple »",
+      "version": "6",
+      "licence": "CC-BY-4.0",
+      "titulaire": "Copyright (c) 2024 Fonticons, Inc. (https://fontawesome.com)",
+      "usage": "icône du bouton de connexion avec Apple (tracé repris sans modification)",
+      "plateformes": "iOS et Android",
+      "groupe": "recopie"
+    },
+    {
+      "composant": "React Navigation",
+      "version": "recopié par expo-router 57.0.14",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) 2017 React Navigation Contributors",
+      "usage": "navigation entre les écrans",
+      "plateformes": "iOS et Android",
+      "groupe": "recopie"
+    },
+    {
+      "composant": "Material Symbols (police)",
+      "version": "2.963",
+      "licence": "Apache-2.0",
+      "titulaire": "Copyright 2026 Google LLC. All Rights Reserved.",
+      "usage": "police d'icônes, via @expo-google-fonts/material-symbols",
+      "plateformes": "Android",
+      "groupe": "recopie"
+    },
+    {
+      "composant": "Hermes",
+      "version": "250829098.0.16",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) Meta Platforms, Inc. and affiliates.",
+      "usage": "moteur JavaScript",
+      "plateformes": "iOS et Android",
+      "groupe": "ios"
+    },
+    {
+      "composant": "Folly",
+      "version": "livrée par React Native 0.86.2",
+      "licence": "Apache-2.0",
+      "titulaire": "Copyright (c) Meta Platforms, Inc. and affiliates.",
+      "usage": "dépendance de React Native",
+      "plateformes": "iOS",
+      "groupe": "ios"
+    },
+    {
+      "composant": "Boost",
+      "version": "1.84.0",
+      "licence": "BSL-1.0",
+      "titulaire": "déclaré BSL-1.0 par le composant",
+      "usage": "dépendance de React Native",
+      "plateformes": "iOS",
+      "groupe": "ios"
+    },
+    {
+      "composant": "glog",
+      "version": "0.3.5",
+      "licence": "BSD-3-Clause",
+      "titulaire": "Copyright (c) 2008, Google Inc.",
+      "usage": "dépendance de React Native",
+      "plateformes": "iOS",
+      "groupe": "ios"
+    },
+    {
+      "composant": "{fmt}",
+      "version": "12.1.0",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) 2012 - present, Victor Zverovich and {fmt} contributors",
+      "usage": "dépendance de React Native",
+      "plateformes": "iOS",
+      "groupe": "ios"
+    },
+    {
+      "composant": "double-conversion",
+      "version": "1.1.6",
+      "licence": "BSD-3-Clause",
+      "titulaire": "Copyright 2006-2011, the V8 project authors. All rights reserved.",
+      "usage": "dépendance de React Native",
+      "plateformes": "iOS",
+      "groupe": "ios"
+    },
+    {
+      "composant": "fast_float",
+      "version": "8.0.0",
+      "licence": "MIT OR Apache-2.0 OR BSL-1.0",
+      "titulaire": "Copyright (c) 2021 The fast_float authors",
+      "usage": "dépendance de React Native",
+      "plateformes": "iOS",
+      "groupe": "ios"
+    },
+    {
+      "composant": "Reachability.swift",
+      "version": "5.2.4",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) 2016 Ashley Mills",
+      "usage": "dépendance d'un module Expo",
+      "plateformes": "iOS",
+      "groupe": "ios"
+    },
+    {
+      "composant": "Skia",
+      "version": "intégré à React Native Skia 2.6.2",
+      "licence": "BSD-3-Clause",
+      "titulaire": "Copyright (c) 2011 Google Inc. All rights reserved.",
+      "usage": "moteur de dessin des médailles",
+      "plateformes": "iOS et Android",
+      "groupe": "skia"
+    },
+    {
+      "composant": "libpng",
+      "version": "1.6.53",
+      "licence": "libpng-2.0",
+      "titulaire": "Copyright (c) 1995-2025 The PNG Reference Library Authors. / Copyright (c) 2018-2025 Cosmin Truta. / Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson. / Copyright (c) 1996-1997 Andreas Dilger. / Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc. / Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson, are / Copyright (c) 1998-2000 Glenn Randers-Pehrson, are derived from / Copyright (c) 1996-1997 Andreas Dilger, are derived from libpng-0.88, / Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.",
+      "usage": "intégré à Skia",
+      "plateformes": "iOS et Android",
+      "groupe": "skia"
+    },
+    {
+      "composant": "zlib",
+      "version": "1.3.0.1",
+      "licence": "Zlib",
+      "titulaire": "Copyright 1995-2023 Jean-loup Gailly and Mark Adler",
+      "usage": "intégré à Skia",
+      "plateformes": "iOS et Android",
+      "groupe": "skia"
+    },
+    {
+      "composant": "libjpeg-turbo",
+      "version": "3.1.0",
+      "licence": "IJG AND BSD-3-Clause AND Zlib",
+      "titulaire": "Copyright (C)2009-2024 D. R. Commander.  All Rights Reserved. / Copyright (C)2015 Viktor Szathmáry.  All Rights Reserved. / This software is based in part on the work of the Independent JPEG Group.",
+      "usage": "intégré à Skia",
+      "plateformes": "iOS et Android",
+      "groupe": "skia"
+    },
+    {
+      "composant": "libwebp",
+      "version": "intégré à Skia",
+      "licence": "BSD-3-Clause",
+      "titulaire": "Copyright (c) 2010, Google Inc. All rights reserved.",
+      "usage": "intégré à Skia",
+      "plateformes": "iOS et Android",
+      "groupe": "skia"
+    },
+    {
+      "composant": "Expat",
+      "version": "2.7.1",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) 1998-2000 Thai Open Source Software Center Ltd and Clark Cooper / Copyright (c) 2001-2025 Expat maintainers",
+      "usage": "intégré à Skia",
+      "plateformes": "iOS et Android",
+      "groupe": "skia"
+    },
+    {
+      "composant": "HarfBuzz",
+      "version": "intégré à Skia",
+      "licence": "MIT-Modern-Variant",
+      "titulaire": "Copyright © 2010-2022  Google, Inc. / Copyright © 2015-2020  Ebrahim Byagowi / Copyright © 2019,2020  Facebook, Inc. / Copyright © 2012,2015  Mozilla Foundation / Copyright © 2011  Codethink Limited / Copyright © 2008,2010  Nokia Corporation and/or its subsidiary(-ies) / Copyright © 2009  Keith Stribley / Copyright © 2011  Martin Hosken and SIL International / Copyright © 2007  Chris Wilson / Copyright © 2005,2006,2020,2021,2022,2023  Behdad Esfahbod / Copyright © 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc. / Copyright © 1998-2005  David Turner and Werner Lemberg / Copyright © 2016  Igalia S.L. / Copyright © 2022  Matthias Clasen / Copyright © 2018,2021  Khaled Hosny / Copyright © 2018,2019,2020  Adobe, Inc / Copyright © 2013-2015  Alexei Podtelezhnikov",
+      "usage": "intégré à Skia",
+      "plateformes": "iOS et Android",
+      "groupe": "skia"
+    },
+    {
+      "composant": "libgrapheme",
+      "version": "intégré à Skia",
+      "licence": "ISC",
+      "titulaire": "Copyright 2019-2025 Laslo Hunhold <dev@frign.de>",
+      "usage": "intégré à Skia",
+      "plateformes": "iOS",
+      "groupe": "skia"
+    },
+    {
+      "composant": "FreeType",
+      "version": "intégré à Skia",
+      "licence": "FTL",
+      "titulaire": "Portions of this software are copyright © The FreeType Project (www.freetype.org). All rights reserved.",
+      "usage": "intégré à Skia",
+      "plateformes": "Android",
+      "groupe": "skia"
+    },
+    {
+      "composant": "AndroidX",
+      "version": "132 bibliothèques",
+      "licence": "Apache-2.0",
+      "titulaire": "The Android Open Source Project",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "AndroidX",
+      "version": "datastore-preferences-external-protobuf 1.1.7",
+      "licence": "BSD-3-Clause",
+      "titulaire": "The Android Open Source Project",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Play Install Referrer Library",
+      "version": "installreferrer 2.2",
+      "licence": "SDK-Android",
+      "titulaire": "déclaré SDK-Android par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "fbjni",
+      "version": "fbjni 0.7.0",
+      "licence": "Apache-2.0",
+      "titulaire": "facebook",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Fresco",
+      "version": "24 bibliothèques",
+      "licence": "MIT",
+      "titulaire": "facebook",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Infer annotations",
+      "version": "infer-annotation 0.18.0",
+      "licence": "MIT",
+      "titulaire": "déclaré MIT par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "React Native pour Android et Hermes",
+      "version": "2 bibliothèques",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) Meta Platforms, Inc. and affiliates. / Facebook",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "SoLoader",
+      "version": "3 bibliothèques",
+      "licence": "Apache-2.0",
+      "titulaire": "Facebook",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Yoga",
+      "version": "proguard-annotations 1.19.0",
+      "licence": "MIT",
+      "titulaire": "facebook",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Glide",
+      "version": "4 bibliothèques",
+      "licence": "Apache-2.0 AND BSD-2-Clause",
+      "titulaire": "Sam Judd",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Google Data Transport",
+      "version": "3 bibliothèques",
+      "licence": "Apache-2.0",
+      "titulaire": "déclaré Apache-2.0 par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Services Google Play",
+      "version": "5 bibliothèques",
+      "licence": "SDK-Android",
+      "titulaire": "déclaré SDK-Android par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Material Components for Android",
+      "version": "material 1.13.0",
+      "licence": "Apache-2.0",
+      "titulaire": "The Android Open Source Project",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "JSR 305 (FindBugs)",
+      "version": "jsr305 3.0.2",
+      "licence": "Apache-2.0",
+      "titulaire": "déclaré Apache-2.0 par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Gson",
+      "version": "gson 2.8.6",
+      "licence": "Apache-2.0",
+      "titulaire": "déclaré Apache-2.0 par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Error Prone annotations",
+      "version": "error_prone_annotations 2.26.0",
+      "licence": "Apache-2.0",
+      "titulaire": "déclaré Apache-2.0 par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Firebase",
+      "version": "10 bibliothèques",
+      "licence": "Apache-2.0",
+      "titulaire": "déclaré Apache-2.0 par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Firebase",
+      "version": "2 bibliothèques",
+      "licence": "SDK-Android",
+      "titulaire": "déclaré SDK-Android par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Guava",
+      "version": "listenablefuture 1.0",
+      "licence": "Apache-2.0",
+      "titulaire": "Kevin Bourrillion",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Bolts",
+      "version": "bolts-tasks 1.4.0",
+      "licence": "BSD-3-Clause",
+      "titulaire": "Parse",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "OkHttp",
+      "version": "2 bibliothèques",
+      "licence": "Apache-2.0",
+      "titulaire": "Square, Inc.",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Okio",
+      "version": "2 bibliothèques",
+      "licence": "Apache-2.0",
+      "titulaire": "Square, Inc.",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "zstd-kmp",
+      "version": "4 bibliothèques",
+      "licence": "Apache-2.0",
+      "titulaire": "Square, Inc.",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Emoji (vanniktech)",
+      "version": "android-image-cropper 4.7.0",
+      "licence": "Apache-2.0",
+      "titulaire": "Niklas Baudy",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Apache Commons Codec",
+      "version": "commons-codec 1.10",
+      "licence": "Apache-2.0",
+      "titulaire": "The Apache Software Foundation",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Apache Commons IO",
+      "version": "commons-io 1.4",
+      "licence": "Apache-2.0",
+      "titulaire": "The Apache Software Foundation",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Pika",
+      "version": "pika-api 0.3.2",
+      "licence": "MIT",
+      "titulaire": "Łukasz Kosmaty",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "javax.inject",
+      "version": "javax.inject 1",
+      "licence": "Apache-2.0",
+      "titulaire": "déclaré Apache-2.0 par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "ShortcutBadger",
+      "version": "ShortcutBadger 1.1.22",
+      "licence": "Apache-2.0",
+      "titulaire": "Leo Lin",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Bouncy Castle",
+      "version": "2 bibliothèques",
+      "licence": "MIT",
+      "titulaire": "Copyright (c) 2000-2023 The Legion of the Bouncy Castle Inc. (https://www.bouncycastle.org)",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Brotli",
+      "version": "dec 0.1.2",
+      "licence": "MIT",
+      "titulaire": "déclaré MIT par le composant",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "JetBrains Java Annotations",
+      "version": "annotations 23.0.0",
+      "licence": "Apache-2.0",
+      "titulaire": "JetBrains Team",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "Kotlin",
+      "version": "16 bibliothèques",
+      "licence": "Apache-2.0",
+      "titulaire": "JetBrains Team / Kotlin Team",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    },
+    {
+      "composant": "JSpecify",
+      "version": "jspecify 1.0.0",
+      "licence": "Apache-2.0",
+      "titulaire": "Kevin Bourrillion",
+      "usage": "bibliothèque Android",
+      "plateformes": "Android",
+      "groupe": "android"
+    }
+  ]
+}

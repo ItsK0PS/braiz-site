@@ -1,0 +1,60 @@
+# braiz-site
+
+Le site getbraiz.com : Astro, pages statiques, déployé par Vercel à chaque
+push sur `main`.
+
+```sh
+npm run dev      # serveur de développement
+npm run build    # site dans dist/
+```
+
+Les pages légales (`/confidentialite`, `/cgu`, `/mentions-legales`,
+`/licences-tierces`) sont écrites en Markdown dans `src/content/legal/`.
+Le gabarit `src/pages/[legal].astro` ne touche jamais à leur texte.
+
+## Licences tierces
+
+La page `/licences-tierces` liste les composants tiers que l'application
+Braiz livre, avec leur version, leur licence, le titulaire des droits, et le
+texte de chaque licence. Elle est **générée** : ne pas modifier
+`src/content/legal/licences-tierces.md` à la main.
+
+```sh
+node scripts/licences-tierces.mjs <dossier de l'application>
+```
+
+Le dossier est la copie de l'application qui part chez les testeurs, celle
+de la mise à jour publiée, avec ses `node_modules` installés. Le script :
+
+- fait un export de production (iOS et Android) dans un dossier temporaire
+  et lit les paquets présents dans ses source maps ;
+- ajoute les modules natifs liés automatiquement (autolinking d'Expo) ;
+- ajoute `scripts/licences-manuelles.json`, la liste tenue à la main de ce
+  qu'aucun paquet ne déclare : ressources et code recopiés (icônes,
+  drapeaux, police), code natif tiers (Hermes, Skia et ce qu'il embarque,
+  bibliothèques Android) ;
+- écrit la page, puis affiche le nombre de composants, la répartition par
+  licence, et ce qui n'est ni MIT, ni BSD, ni Apache, ni ISC.
+
+Il échoue sans rien écrire si une licence n'a pas de texte dans
+`scripts/licences/`, si un paquet ne déclare pas de licence, si un fichier
+livré hors des paquets porte une mention de licence absente de la liste
+tenue à la main, ou si cette liste n'est pas vérifiée pour la version native
+de l'application (`runtimeVersion` de son `app.json`). Le dossier temporaire
+de l'export reste à effacer à la main ; le script en affiche le chemin.
+
+### Quand la relancer
+
+- **Avant chaque mise à jour publiée** : comparer l'empreinte de
+  `package-lock.json` de l'application (`shasum -a 256 package-lock.json`)
+  à celle qu'affiche la page (par groupes de 8 caractères, espaces à
+  ignorer). Si elle diffère, relancer le script, puis publier la page avant
+  la mise à jour.
+- **À chaque nouvelle version native** (changement de `runtimeVersion`) :
+  revérifier d'abord la liste tenue à la main (pods iOS, dépendances Gradle
+  de release et leurs licences, bibliothèques embarquées par Skia,
+  ressources recopiées), passer son champ `versionNative` à la nouvelle
+  version, puis relancer le script.
+
+Les textes de `scripts/licences/` sont ceux de la liste SPDX
+(`spdx/license-list-data`, version 3.27.0).

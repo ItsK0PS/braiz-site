@@ -1,6 +1,6 @@
 # Conditions générales d'utilisation - Braiz
 
-**Dernière mise à jour : 6 novembre 2026**
+**Dernière mise à jour : 26 novembre 2026**
 
 ---
 
@@ -109,7 +109,7 @@ Ces limitations ne s'appliquent pas en cas de faute lourde ou intentionnelle, ni
 
 ## 9. Propriété intellectuelle
 
-L'application, son nom, son logo, ses illustrations et son code appartiennent à l'éditeur. Tu n'as pas le droit de les copier, de les modifier ni de les réutiliser sans autorisation écrite.
+L'application, son nom, son logo, ses illustrations et son code appartiennent à l'éditeur, à l'exception des composants tiers listés dans les [licences tierces](/licences-tierces), dont les icônes Phosphor reprises dans les médailles des trophées : ils restent la propriété de leurs titulaires et sont utilisés sous leur propre licence. Les marques et logos tiers, dont ceux d'Apple et de Google, appartiennent à leurs titulaires. Tu n'as pas le droit de copier, de modifier ni de réutiliser ce qui appartient à l'éditeur sans autorisation écrite.
 
 Les contenus que tu publies - descriptions, notes, photos, messages - restent tiens. Tu accordes à Braiz le droit de les stocker et de les afficher aux membres concernés, dans le seul but de faire fonctionner le service.
 

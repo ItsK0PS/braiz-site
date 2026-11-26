@@ -1,6 +1,6 @@
 # Mentions légales
 
-**Dernière mise à jour : 6 novembre 2026**
+**Dernière mise à jour : 26 novembre 2026**
 
 ## Éditeur du site et de l'application
 
@@ -24,7 +24,11 @@ Les données de l'application sont hébergées par **Supabase**, dont les modali
 
 ## Propriété intellectuelle
 
-Le nom Braiz, le logo, les illustrations, les textes et le code de l'application sont la propriété de leur éditeur. Toute reproduction ou réutilisation sans autorisation écrite est interdite.
+Le nom Braiz, le logo, les illustrations, les textes et le code de l'application sont la propriété de leur éditeur, à l'exception des composants tiers listés dans les [licences tierces](/licences-tierces), dont les icônes Phosphor reprises dans les médailles des trophées : ils restent la propriété de leurs titulaires et sont utilisés sous leur propre licence. Les marques et logos tiers, dont ceux d'Apple et de Google, appartiennent à leurs titulaires. Hors ces composants, toute reproduction ou réutilisation sans autorisation écrite est interdite.
+
+## Licences tierces
+
+L'application Braiz est construite avec des composants tiers, utilisés sous leur licence d'origine. Leur liste et le texte de ces licences sont sur la page [Licences tierces](/licences-tierces).
 
 ## Contact
 
