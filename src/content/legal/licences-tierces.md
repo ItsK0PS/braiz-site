@@ -4,7 +4,7 @@
 
 **Dernière mise à jour : 26 novembre 2026**
 
-L'application Braiz (version 0.2.0 et ses mises à jour) contient les composants tiers ci-dessous, utilisés sous leur licence d'origine. Pour chacun : sa version quand elle est connue, sa licence et le titulaire des droits tel que le composant le déclare. Les textes des licences suivent le tableau, en anglais, seule version qui fait foi.
+L'application Braiz (version 0.2.0 et ses mises à jour) contient les composants tiers ci-dessous, utilisés sous leur licence d'origine. Pour chacun : sa version quand elle est connue, sa licence et le titulaire des droits tel que le composant le déclare. Les textes des licences suivent les tableaux, en anglais, seule version qui fait foi.
 
 180 lignes en tout. Liste vérifiée pour la version native 5 de l'application. Empreinte des dépendances (SHA-256 de package-lock.json, par groupes de 8 caractères) : ab873998 46ef390f 19f45839 e5e46a56 73312a0a a9c164b5 1554a7a7 6816eb96.
 
@@ -193,7 +193,7 @@ Composants compilés dans l'application sans paquet JavaScript. Pour Android, un
 | OkHttp | 2 bibliothèques | Apache-2.0 | Square, Inc. |
 | Okio | 2 bibliothèques | Apache-2.0 | Square, Inc. |
 | zstd-kmp | 4 bibliothèques | Apache-2.0 | Square, Inc. |
-| Emoji (vanniktech) | android-image-cropper 4.7.0 | Apache-2.0 | Niklas Baudy |
+| Android Image Cropper | android-image-cropper 4.7.0 | Apache-2.0 | Niklas Baudy |
 | Apache Commons Codec | commons-codec 1.10 | Apache-2.0 | The Apache Software Foundation |
 | Apache Commons IO | commons-io 1.4 | Apache-2.0 | The Apache Software Foundation |
 | Pika | pika-api 0.3.2 | MIT | Łukasz Kosmaty |

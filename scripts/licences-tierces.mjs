@@ -22,9 +22,10 @@
 // sinon « déclaré <licence> par le paquet ». Les mentions sont reproduites
 // telles quelles. Un fichier NOTICE est reproduit en entier.
 //
-// Le script n'écrit rien dans le dossier de l'application : l'export et le
-// cache du bundler vont dans un dossier temporaire neuf, et l'état git du
-// dossier est comparé avant et après. Il échoue sans rien écrire si une
+// Dans le dossier de l'application, le script n'écrit que le journal de
+// l'export (.expo/, ignoré par git) : l'export et le cache du bundler vont
+// dans un dossier temporaire neuf, et l'état git du dossier est comparé
+// avant et après. Il échoue sans rien écrire si une
 // licence n'a pas de texte connu, si un paquet ne déclare pas de licence, ou
 // si un fichier livré hors des paquets porte une mention de licence absente
 // de la liste tenue à la main.
@@ -53,8 +54,10 @@ const LIENS = {
 // est signalé dans le résumé de la console.
 const FAMILLES = /^(MIT|BSD-[0-9]-Clause|0BSD|Apache-2\.0|ISC)$/;
 
+let tmp = null;
 function echec(message) {
-  console.error(`licences-tierces : ${message}\nAucun fichier écrit.`);
+  console.error(`licences-tierces : ${message}\nPage non écrite.`);
+  if (tmp) console.error(`Dossier temporaire de l'export, à effacer à la main : ${tmp}`);
   process.exit(1);
 }
 
@@ -71,7 +74,7 @@ const etatGit = () => lancer("git", ["status", "--porcelain"]);
 // --- 1. Ce qui est livré ------------------------------------------------
 
 const etatAvant = etatGit();
-const tmp = mkdtempSync(join(tmpdir(), "licences-tierces-"));
+tmp = mkdtempSync(join(tmpdir(), "licences-tierces-"));
 const tmpBundler = join(tmp, "tmp");
 mkdirSync(tmpBundler);
 // TMPDIR neuf : le cache du bundler (os.tmpdir()/metro-cache) ne doit
@@ -295,7 +298,7 @@ const page = [
   "",
   `L'application Braiz (version ${appJson.version} et ses mises à jour) contient les composants tiers ci-dessous, ` +
     "utilisés sous leur licence d'origine. Pour chacun : sa version quand elle est connue, sa licence et le titulaire " +
-    "des droits tel que le composant le déclare. Les textes des licences suivent le tableau, en anglais, seule " +
+    "des droits tel que le composant le déclare. Les textes des licences suivent les tableaux, en anglais, seule " +
     "version qui fait foi.",
   "",
   // Empreinte par groupes de 8 : d'un seul tenant, ses 64 caractères

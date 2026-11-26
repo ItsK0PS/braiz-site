@@ -428,7 +428,7 @@
       "groupe": "android"
     },
     {
-      "composant": "Emoji (vanniktech)",
+      "composant": "Android Image Cropper",
       "version": "android-image-cropper 4.7.0",
       "licence": "Apache-2.0",
       "titulaire": "Niklas Baudy",
