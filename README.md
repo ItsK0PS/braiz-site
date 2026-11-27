@@ -41,15 +41,18 @@ Il échoue sans rien écrire si une licence n'a pas de texte dans
 livré hors des paquets porte une mention de licence absente de la liste
 tenue à la main, ou si cette liste n'est pas vérifiée pour la version native
 de l'application (`runtimeVersion` de son `app.json`). Le dossier temporaire
-de l'export reste à effacer à la main ; le script en affiche le chemin.
+de l'export est effacé en fin de passage, même en cas d'échec.
 
 ### Quand la relancer
 
-- **Avant chaque mise à jour publiée** : comparer l'empreinte de
-  `package-lock.json` de l'application (`shasum -a 256 package-lock.json`)
-  à celle qu'affiche la page (par groupes de 8 caractères, espaces à
-  ignorer). Si elle diffère, relancer le script, puis publier la page avant
-  la mise à jour.
+- **Avant chaque mise à jour publiée** : relancer le script sur la copie
+  de l'application qui part en mise à jour. La page doit rester identique
+  (`git diff` vide). Sinon : montrer le diff, mettre le site en ligne, et
+  seulement ensuite publier la mise à jour. L'empreinte de
+  `package-lock.json` affichée par la page (par groupes de 8 caractères)
+  ne suffit pas : elle ne change ni quand une mise à jour importe pour la
+  première fois un paquet déjà installé, ni quand elle recopie une
+  ressource.
 - **À chaque nouvelle version native** (changement de `runtimeVersion`) :
   revérifier d'abord la liste tenue à la main (pods iOS, dépendances Gradle
   de release et leurs licences, bibliothèques embarquées par Skia,

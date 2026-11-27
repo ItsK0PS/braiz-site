@@ -35,7 +35,7 @@
 // et des mentions de droits y entrent.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -54,10 +54,22 @@ const LIENS = {
 // est signalé dans le résumé de la console.
 const FAMILLES = /^(MIT|BSD-[0-9]-Clause|0BSD|Apache-2\.0|ISC)$/;
 
+// Le dossier temporaire de l'export (une centaine de Mo) est effacé à la
+// sortie du script, qu'il réussisse ou échoue : à la fin normale, après
+// echec(), sur une exception, ou sur Ctrl-C. Seul ce dossier, créé par ce
+// passage, est effacé.
 let tmp = null;
+function menage() {
+  if (!tmp) return;
+  rmSync(tmp, { recursive: true, force: true });
+  tmp = null;
+}
+process.on("exit", menage);
+process.on("SIGINT", () => process.exit(130));
+process.on("SIGTERM", () => process.exit(143));
+
 function echec(message) {
   console.error(`licences-tierces : ${message}\nPage non écrite.`);
-  if (tmp) console.error(`Dossier temporaire de l'export, à effacer à la main : ${tmp}`);
   process.exit(1);
 }
 
@@ -338,7 +350,14 @@ const page = [
 if (etatGit() !== etatAvant) echec("l'état git du dossier de l'application a changé pendant l'export");
 if (/\/Users\/|\/home\/|\/private\/|\/var\/folders\/|[A-Z]:\\\\/.test(page)) echec("la page contient un chemin local");
 if (page.includes("—")) echec("la page contient un tiret cadratin");
-writeFileSync(SORTIE, page);
+// Rien d'autre que la date n'a changé : la page existante reste telle
+// quelle, date comprise. La règle « page identique avant chaque mise à
+// jour publiée » (README.md) ne doit pas sauter sur le seul changement de
+// jour.
+const sansDate = (texte) => texte.replace(/\*\*Dernière mise à jour : [^*]*\*\*/, "");
+const avant = existsSync(SORTIE) ? readFileSync(SORTIE, "utf8") : null;
+const inchangee = avant !== null && sansDate(avant) === sansDate(page);
+if (!inchangee) writeFileSync(SORTIE, page);
 
 const parLicence = {};
 for (const l of toutes) parLicence[l.licence] = (parLicence[l.licence] ?? 0) + 1;
@@ -347,5 +366,4 @@ console.log(`${listePaquets.length} paquets livrés, ${manuelles.composants.leng
 console.log("Par licence :", Object.entries(parLicence).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(", "));
 console.log(`Hors MIT, BSD, Apache, ISC (${horsFamilles.length}) :`);
 for (const l of horsFamilles) console.log(`  ${l.composant} ${l.version} : ${l.licence}`);
-console.log(`Notices reproduites : ${notices.length}. Page écrite : src/content/legal/licences-tierces.md`);
-console.log(`Dossier temporaire de l'export, à effacer à la main : ${tmp}`);
+console.log(`Notices reproduites : ${notices.length}. ${inchangee ? "Page inchangée" : "Page écrite"} : src/content/legal/licences-tierces.md`);
