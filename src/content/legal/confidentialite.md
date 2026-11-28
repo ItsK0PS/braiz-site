@@ -68,7 +68,7 @@ Une notification contient le **nom du groupe**, le **nom de l'auteur** et un **e
 
 Sur Android, le service de Google crée son propre jeton, avec un identifiant d'installation Firebase, dès le premier lancement de l'application, même si tu n'as pas autorisé les notifications. Braiz n'enregistre son jeton de notification que si elles sont autorisées ; jusqu'à Android 12, elles le sont par défaut.
 
-Le jeton est supprimé de nos serveurs quand tu te déconnectes de l'application sur ce téléphone, ou quand tu supprimes ton compte. Deux exceptions : si tu avais coupé les notifications dans les réglages du téléphone avant de te déconnecter, ou si la déconnexion se fait sans réseau, le jeton reste lié à ton compte, et ce téléphone peut encore recevoir les notifications du chat de tes groupes. Il est alors supprimé au plus tard quand tu supprimes ton compte. Tu peux aussi désactiver les notifications à tout moment dans les réglages de ton téléphone.
+Le jeton est supprimé de nos serveurs quand tu te déconnectes de l'application sur ce téléphone, ou quand tu supprimes ton compte. Il peut arriver que le jeton reste lié à ton compte après la déconnexion, par exemple si tu avais coupé les notifications dans les réglages du téléphone, ou si la déconnexion se fait sans réseau : ce téléphone peut alors encore recevoir les notifications du chat de tes groupes. Le jeton est dans tous les cas supprimé quand tu supprimes ton compte. Tu peux aussi désactiver les notifications à tout moment dans les réglages de ton téléphone.
 
 ### Données techniques
 
@@ -157,7 +157,7 @@ Il y a une exception qu'il faut expliquer honnêtement : **les dépenses et les 
 
 **Les messages du chat** que tu as envoyés restent visibles par les membres du groupe, dissociés de ton identité.
 
-**Le jeton de notification** est supprimé des serveurs de Braiz quand tu te déconnectes de l'application sur ton téléphone, sauf dans les deux cas décrits plus haut (« Tes notifications »), et dans tous les cas quand tu supprimes ton compte. Sur Android, d'après sa documentation, Google supprime actuellement le jeton et l'identifiant d'installation après 270 jours d'inactivité de l'appareil.
+**Le jeton de notification** est supprimé des serveurs de Braiz quand tu te déconnectes de l'application sur ton téléphone, sauf dans les cas décrits plus haut (« Tes notifications »), et dans tous les cas quand tu supprimes ton compte. Sur Android, d'après sa documentation, Google supprime actuellement le jeton et l'identifiant d'installation après 270 jours d'inactivité.
 
 **Les e-mails de connexion** (codes, confirmations) sont conservés trente jours par notre prestataire d'envoi, puis supprimés.
 
