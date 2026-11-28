@@ -55,9 +55,14 @@ const LIENS = {
 const FAMILLES = /^(MIT|BSD-[0-9]-Clause|0BSD|Apache-2\.0|ISC)$/;
 
 // Le dossier temporaire de l'export (une centaine de Mo) est effacé à la
-// sortie du script, qu'il réussisse ou échoue : à la fin normale, après
-// echec(), sur une exception, ou sur Ctrl-C. Seul ce dossier, créé par ce
-// passage, est effacé.
+// sortie du script : à la fin normale, après echec(), et sur une exception.
+// Ctrl-C : sans gestionnaire, Node s'arrêterait net, sans ménage (mesuré).
+// Avec lui, un Ctrl-C pendant l'export arrête l'export (même groupe de
+// processus), ce qui lève une exception, et la sortie efface le dossier
+// (mesuré). Un Ctrl-C reçu plus tard n'est traité qu'à la fin du passage
+// (le script est synchrone) : la page peut être écrite, puis le dossier
+// effacé. Un kill -9 laisse le dossier. Seul le dossier créé par ce
+// passage est jamais effacé.
 let tmp = null;
 function menage() {
   if (!tmp) return;
@@ -66,7 +71,6 @@ function menage() {
 }
 process.on("exit", menage);
 process.on("SIGINT", () => process.exit(130));
-process.on("SIGTERM", () => process.exit(143));
 
 function echec(message) {
   console.error(`licences-tierces : ${message}\nPage non écrite.`);

@@ -34,7 +34,9 @@ de la mise à jour publiée, avec ses `node_modules` installés. Le script :
   drapeaux, police), code natif tiers (Hermes, Skia et ce qu'il embarque,
   bibliothèques Android) ;
 - écrit la page, puis affiche le nombre de composants, la répartition par
-  licence, et ce qui n'est ni MIT, ni BSD, ni Apache, ni ISC.
+  licence, et ce qui n'est ni MIT, ni BSD, ni Apache, ni ISC. Si rien
+  d'autre que la date ne change, la page existante reste telle quelle : sa
+  date est celle du dernier changement de contenu.
 
 Il échoue sans rien écrire si une licence n'a pas de texte dans
 `scripts/licences/`, si un paquet ne déclare pas de licence, si un fichier
@@ -47,8 +49,10 @@ de l'export est effacé en fin de passage, même en cas d'échec.
 
 - **Avant chaque mise à jour publiée** : relancer le script sur la copie
   de l'application qui part en mise à jour. La page doit rester identique
-  (`git diff` vide). Sinon : montrer le diff, mettre le site en ligne, et
-  seulement ensuite publier la mise à jour. L'empreinte de
+  à celle en ligne : `git diff origin/main -- src/content/legal/licences-tierces.md`
+  vide, et aucun commit en avance sur `origin/main`. Sinon : montrer le
+  diff, mettre le site en ligne, et seulement ensuite publier la mise à
+  jour. L'empreinte de
   `package-lock.json` affichée par la page (par groupes de 8 caractères)
   ne suffit pas : elle ne change ni quand une mise à jour importe pour la
   première fois un paquet déjà installé, ni quand elle recopie une
