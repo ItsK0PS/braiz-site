@@ -59,10 +59,12 @@ const FAMILLES = /^(MIT|BSD-[0-9]-Clause|0BSD|Apache-2\.0|ISC)$/;
 // Ctrl-C : sans gestionnaire, Node s'arrêterait net, sans ménage (mesuré).
 // Avec lui, un Ctrl-C pendant l'export arrête l'export (même groupe de
 // processus), ce qui lève une exception, et la sortie efface le dossier
-// (mesuré). Un Ctrl-C reçu plus tard n'est traité qu'à la fin du passage
-// (le script est synchrone) : la page peut être écrite, puis le dossier
-// effacé. Un kill -9 laisse le dossier. Seul le dossier créé par ce
-// passage est jamais effacé.
+// (mesuré) ; de même pendant les autres commandes lancées (autolinking,
+// git), sans que la page soit écrite (déduit). Pendant le calcul en
+// JavaScript, le script étant synchrone, le Ctrl-C n'est traité qu'à la fin
+// du passage : la page peut être écrite, puis le dossier effacé (déduit).
+// Un kill (SIGTERM) ou un kill -9 laisse le dossier. Aucun autre dossier
+// que celui de ce passage n'est effacé.
 let tmp = null;
 function menage() {
   if (!tmp) return;
