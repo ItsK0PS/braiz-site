@@ -1,6 +1,6 @@
 # Politique de confidentialité - Braiz
 
-**Dernière mise à jour : 6 novembre 2026**
+**Dernière mise à jour : 28 novembre 2026**
 
 Braiz est une application mobile qui permet de partager des dépenses entre amis et de suivre qui doit quoi à qui. Cette politique explique quelles données sont collectées, pourquoi, qui y a accès et combien de temps elles sont conservées.
 
@@ -66,7 +66,9 @@ Si tu acceptes les notifications, Braiz enregistre un **identifiant technique de
 
 Une notification contient le **nom du groupe**, le **nom de l'auteur** et un **extrait du message**. Pour arriver jusqu'à ton téléphone, elle passe par le service de notifications d'**Expo**, puis par celui d'**Apple** sur iPhone ou de **Google** sur Android.
 
-Le jeton est supprimé quand tu te déconnectes de l'application sur ce téléphone, ou quand tu supprimes ton compte. Tu peux aussi désactiver les notifications à tout moment dans les réglages de ton téléphone.
+Sur Android, le service de Google crée ce jeton, avec un identifiant d'installation Firebase, dès le premier lancement de l'application, même si tu n'as pas autorisé les notifications. Braiz ne l'enregistre que si elles sont autorisées ; jusqu'à Android 12, elles le sont par défaut.
+
+Le jeton est supprimé de nos serveurs quand tu te déconnectes de l'application sur ce téléphone, ou quand tu supprimes ton compte. Tu peux aussi désactiver les notifications à tout moment dans les réglages de ton téléphone.
 
 ### Données techniques
 
@@ -122,9 +124,9 @@ Braiz s'appuie sur des prestataires techniques, appelés sous-traitants. Ils tra
 |---|---|---|
 | **Supabase** | Hébergement de la base de données, stockage des fichiers, authentification | Toutes les données de l'application |
 | **Resend**   | Envoi des e-mails de connexion (codes de connexion, confirmation d'un changement d'adresse) | Adresse e-mail |
-| **Apple**    | Connexion avec Apple, distribution de l'application, rapports de plantage, notifications sur iPhone | Identifiant de compte, adresse e-mail (réelle ou relais), nom à la première connexion, jeton et contenu des notifications, données techniques |
-| **Expo**     | Compilation de l'application, mises à jour, acheminement des notifications | Jeton et contenu des notifications, données techniques |
-| **Google**   | Notifications sur Android, messagerie de l'adresse contact@getbraiz.com | Jeton et contenu des notifications ; messages que tu nous envoies |
+| **Apple**    | Connexion avec Apple, distribution de l'application, rapports de plantage, notifications sur iPhone (Apple Push Notification service) | Identifiant de compte, adresse e-mail (réelle ou relais), nom à la première connexion, jeton et contenu des notifications, données techniques |
+| **Expo**     | Compilation de l'application, mises à jour, acheminement des notifications | Jeton et contenu des notifications, identifiants d'installation, données techniques |
+| **Google**   | Notifications sur Android (Firebase Cloud Messaging), messagerie de l'adresse contact@getbraiz.com | Jeton et contenu des notifications, identifiant d'installation Firebase, version de l'application, données techniques ; messages que tu nous envoies |
 | **Vercel** | Hébergement du site getbraiz.com et mesure de sa fréquentation | Données techniques de visite (pages vues, localisation approximative, type d'appareil) |
 
 Resend, Apple, Expo, Google et Vercel sont établis aux États-Unis. Resend envoie les e-mails depuis l'Irlande, mais conserve ses données aux États-Unis. Ces transferts sont encadrés par les clauses contractuelles types de la Commission européenne ou, pour les entreprises qui y ont adhéré, par le cadre de protection des données entre l'Union européenne et les États-Unis (Data Privacy Framework).
@@ -155,7 +157,7 @@ Il y a une exception qu'il faut expliquer honnêtement : **les dépenses et les 
 
 **Les messages du chat** que tu as envoyés restent visibles par les membres du groupe, dissociés de ton identité.
 
-**Le jeton de notification** est supprimé quand tu te déconnectes de l'application sur ton téléphone, ou quand tu supprimes ton compte.
+**Le jeton de notification** est supprimé des serveurs de Braiz quand tu te déconnectes de l'application sur ton téléphone, ou quand tu supprimes ton compte. Sur Android, Google supprime le jeton et l'identifiant d'installation après 270 jours sans utilisation de l'application.
 
 **Les e-mails de connexion** (codes, confirmations) sont conservés trente jours par notre prestataire d'envoi, puis supprimés.
 
