@@ -14,7 +14,7 @@ Le responsable du traitement est la société **BRAIZ**, société par actions s
 
 Contact : **contact@getbraiz.com**
 
-Braiz est actuellement en phase de test fermée. L'application est distribuée à un nombre limité de testeurs et n'est pas ouverte au public.
+Braiz est actuellement distribuée à un nombre limité de testeurs, dans une version de pré-lancement.
 
 ---
 
@@ -66,9 +66,9 @@ Si tu acceptes les notifications, Braiz enregistre un **identifiant technique de
 
 Une notification contient le **nom du groupe**, le **nom de l'auteur** et un **extrait du message**. Pour arriver jusqu'à ton téléphone, elle passe par le service de notifications d'**Expo**, puis par celui d'**Apple** sur iPhone ou de **Google** sur Android.
 
-Sur Android, le service de Google crée ce jeton, avec un identifiant d'installation Firebase, dès le premier lancement de l'application, même si tu n'as pas autorisé les notifications. Braiz ne l'enregistre que si elles sont autorisées ; jusqu'à Android 12, elles le sont par défaut.
+Sur Android, le service de Google crée son propre jeton, avec un identifiant d'installation Firebase, dès le premier lancement de l'application, même si tu n'as pas autorisé les notifications. Braiz n'enregistre son jeton de notification que si elles sont autorisées ; jusqu'à Android 12, elles le sont par défaut.
 
-Le jeton est supprimé de nos serveurs quand tu te déconnectes de l'application sur ce téléphone, ou quand tu supprimes ton compte. Tu peux aussi désactiver les notifications à tout moment dans les réglages de ton téléphone.
+Le jeton est supprimé de nos serveurs quand tu te déconnectes de l'application sur ce téléphone, ou quand tu supprimes ton compte. Deux exceptions : si tu avais coupé les notifications dans les réglages du téléphone avant de te déconnecter, ou si la déconnexion se fait sans réseau, le jeton reste lié à ton compte, et ce téléphone peut encore recevoir les notifications du chat de tes groupes. Il est alors supprimé au plus tard quand tu supprimes ton compte. Tu peux aussi désactiver les notifications à tout moment dans les réglages de ton téléphone.
 
 ### Données techniques
 
@@ -157,11 +157,11 @@ Il y a une exception qu'il faut expliquer honnêtement : **les dépenses et les 
 
 **Les messages du chat** que tu as envoyés restent visibles par les membres du groupe, dissociés de ton identité.
 
-**Le jeton de notification** est supprimé des serveurs de Braiz quand tu te déconnectes de l'application sur ton téléphone, ou quand tu supprimes ton compte. Sur Android, Google supprime le jeton et l'identifiant d'installation après 270 jours sans utilisation de l'application.
+**Le jeton de notification** est supprimé des serveurs de Braiz quand tu te déconnectes de l'application sur ton téléphone, sauf dans les deux cas décrits plus haut (« Tes notifications »), et dans tous les cas quand tu supprimes ton compte. Sur Android, d'après sa documentation, Google supprime actuellement le jeton et l'identifiant d'installation après 270 jours d'inactivité de l'appareil.
 
 **Les e-mails de connexion** (codes, confirmations) sont conservés trente jours par notre prestataire d'envoi, puis supprimés.
 
-**Des sauvegardes de la base de données** sont réalisées chaque jour, pour pouvoir restaurer le service en cas d'incident. Elles sont stockées sur un support chiffré, conservées trente jours, puis supprimées automatiquement ; seule la plus récente est toujours gardée, pour ne jamais se retrouver sans sauvegarde. En fonctionnement normal, une donnée effacée de l'application disparaît donc des sauvegardes dans les trente jours.
+**Des sauvegardes** de la base de données et des fichiers (photos de profil et justificatifs) sont réalisées chaque jour, pour pouvoir restaurer le service en cas d'incident. Elles sont stockées sur un support chiffré, conservées trente jours, puis supprimées automatiquement. En fonctionnement normal, une donnée effacée de l'application disparaît donc des sauvegardes dans les trente jours. Seule exception : si les sauvegardes s'interrompent, les plus anciennes ne sont supprimées qu'une fois trois sauvegardes récentes refaites, pour ne jamais se retrouver sans copie.
 
 **Les journaux techniques** sont conservés au maximum trente jours.
 
