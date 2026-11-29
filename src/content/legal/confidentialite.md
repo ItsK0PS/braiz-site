@@ -1,6 +1,6 @@
 # Politique de confidentialité - Braiz
 
-**Dernière mise à jour : 28 novembre 2026**
+**Dernière mise à jour : 29 novembre 2026**
 
 Braiz est une application mobile qui permet de partager des dépenses entre amis et de suivre qui doit quoi à qui. Cette politique explique quelles données sont collectées, pourquoi, qui y a accès et combien de temps elles sont conservées.
 
@@ -106,7 +106,7 @@ Les visites d'une même journée sont distinguées par une empreinte calculée �
 
 C'est un point important dans une application de groupe.
 
-**Les membres de tes groupes voient :** ton nom d'affichage, ta photo de profil, les dépenses que tu as payées, les parts qui te sont attribuées, tes remboursements, ton solde, tes messages dans le chat du groupe, et les trophées que tu détiens dans ce groupe, **ainsi que ton IBAN et le nom de son titulaire, si tu les as ajoutés**.
+**Les membres de tes groupes voient :** ton nom d'affichage, ta photo de profil, les dépenses que tu as payées, les parts qui te sont attribuées, tes remboursements, ton solde, tes messages dans le chat du groupe, et les trophées que tu détiens dans ce groupe, avec le nombre de fois où tu les as décrochés dans ce groupe (jamais le total cumulé), **ainsi que ton IBAN et le nom de son titulaire, si tu les as ajoutés**.
 
 Ton IBAN est visible par **tous les membres des groupes que tu partages**, pas seulement par ceux qui te doivent de l'argent : qui doit quoi à qui change à chaque nouvelle dépense, et la personne qui te rembourse doit toujours pouvoir le trouver. Les personnes avec qui tu ne partages aucun groupe ne le voient jamais.
 
