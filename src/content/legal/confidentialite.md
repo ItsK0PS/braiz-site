@@ -1,6 +1,6 @@
 # Politique de confidentialité - Braiz
 
-**Dernière mise à jour : 29 novembre 2026**
+**Dernière mise à jour : 1er décembre 2026**
 
 Braiz est une application mobile qui permet de partager des dépenses entre amis et de suivre qui doit quoi à qui. Cette politique explique quelles données sont collectées, pourquoi, qui y a accès et combien de temps elles sont conservées.
 
@@ -127,7 +127,7 @@ Braiz s'appuie sur des prestataires techniques, appelés sous-traitants. Ils tra
 | **Apple**    | Connexion avec Apple, distribution de l'application, rapports de plantage, notifications sur iPhone (Apple Push Notification service) | Identifiant de compte, adresse e-mail (réelle ou relais), nom à la première connexion, jeton et contenu des notifications, données techniques |
 | **Expo**     | Compilation de l'application, mises à jour, acheminement des notifications | Jeton et contenu des notifications, identifiants d'installation, données techniques |
 | **Google**   | Notifications sur Android (Firebase Cloud Messaging), messagerie de l'adresse contact@getbraiz.com | Jeton et contenu des notifications, identifiant d'installation Firebase, version de l'application, données techniques ; messages que tu nous envoies |
-| **Vercel** | Hébergement du site getbraiz.com et mesure de sa fréquentation | Données techniques de visite (pages vues, localisation approximative, type d'appareil) |
+| **Vercel** | Hébergement du site getbraiz.com et mesure de sa fréquentation ; hébergement du logo affiché dans l'e-mail du code de connexion | Données techniques de visite (pages vues, localisation approximative, type d'appareil) ; adresse IP et données techniques quand ta messagerie affiche ce logo |
 
 Resend, Apple, Expo, Google et Vercel sont établis aux États-Unis. Resend envoie les e-mails depuis l'Irlande, mais conserve ses données aux États-Unis. Ces transferts sont encadrés par les clauses contractuelles types de la Commission européenne ou, pour les entreprises qui y ont adhéré, par le cadre de protection des données entre l'Union européenne et les États-Unis (Data Privacy Framework).
 
