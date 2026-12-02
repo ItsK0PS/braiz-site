@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.getbraiz.app",
+      "sha256_cert_fingerprints": [
+        "1E:22:0D:BB:CA:70:69:2D:F1:37:35:5B:F3:BA:10:7A:9F:FF:54:61:CA:AD:B2:CF:F0:20:94:AF:89:0A:63:CD"
+      ]
+    }
+  }
+]
