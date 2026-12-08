@@ -114,8 +114,12 @@ import Base from "../layouts/Base.astro";
         </div>
 
         <!-- ⚠️ Le point que les testeurs doivent lire ICI et pas seulement
-             dans le message qui les a amenés : un lien ouvert avant d'avoir
-             un compte n'est pas mémorisé par l'application. -->
+             dans le message qui les a amenés. Depuis la distribution du
+             08/12 (APK 0.2.0 (7), build iOS 8), une invitation ouverte
+             AVEC l'application installée est gardée 24 h et reprise après
+             la connexion (DL-1, par OTA sur tous les binaires actuels). Ce
+             qui reste vrai : si Braiz n'était PAS installée au moment du
+             lien, rien n'est retenu (pas de lien différé), d'où le code. -->
         <h2 class="join__h2">Une fois l'application installée</h2>
         <ol class="steps">
           <li>Ouvre Braiz et <strong>crée ton compte</strong>.</li>
@@ -125,9 +129,9 @@ import Base from "../layouts/Base.astro";
 
         <div class="join__warn">
           <strong>Garde ton code sous la main.</strong>
-          L'application ne retient pas une invitation ouverte avant la
-          création de ton compte. Copie le code maintenant, ou reviens sur
-          cette page une fois ton compte créé.
+          Si Braiz n'était pas encore installée quand tu as ouvert ce lien,
+          l'application ne peut pas le retrouver. Copie le code maintenant,
+          ou rouvre ce lien une fois Braiz installée.
         </div>
 
         <p class="join__desktop" id="desktop-note">
