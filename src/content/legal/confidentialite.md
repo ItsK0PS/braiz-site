@@ -1,6 +1,6 @@
 # Politique de confidentialité - Braiz
 
-**Dernière mise à jour : 1er décembre 2026**
+**Dernière mise à jour : 13 décembre 2026**
 
 Braiz est une application mobile qui permet de partager des dépenses entre amis et de suivre qui doit quoi à qui. Cette politique explique quelles données sont collectées, pourquoi, qui y a accès et combien de temps elles sont conservées.
 
@@ -40,6 +40,16 @@ Si tu choisis **« Masquer mon adresse e-mail »**, Apple ne communique pas ton 
 - **Justificatifs** - les photos de tickets que tu ajoutes à une dépense
 - **Répartitions** - la part de chaque personne sur chaque dépense
 - **Remboursements** - qui a remboursé qui, quel montant, quand
+
+### Le scan de tickets
+
+Quand tu ajoutes une dépense, tu peux **scanner un ticket de caisse** au lieu de taper le montant. Cette fonction est facultative : tu peux toujours tout saisir à la main.
+
+- **La photo du ticket** est envoyée à **Anthropic**, un service d'intelligence artificielle, qui la lit et renvoie l'enseigne, la date, la devise, le total et, quand l'application le demande, le détail des articles. L'enseigne, la date et, pour un ticket en euros, le total remplissent le formulaire : c'est à toi de les relire avant d'enregistrer la dépense. S'il est demandé, le détail des articles sert seulement à te proposer une répartition article par article : Braiz ne l'enregistre pas et ne garde que les parts que tu valides.
+- **Braiz ne garde pas cette photo sur ses serveurs** : elle passe par le serveur de Braiz sans y être enregistrée, ni dans la base, ni dans le stockage, ni dans les journaux techniques. Si tu veux un justificatif, ajoute toi-même une photo du ticket à la dépense.
+- **Un compteur des scans** sert à limiter leur nombre : pour chaque scan, la date et l'heure, le groupe, ton compte et son résultat (réussi ou non). Il ne contient ni l'image ni ce qui a été lu.
+
+Avant ton premier scan, l'application te prévient que la photo part chez Anthropic, aux États-Unis, et te demande de confirmer. Évite de scanner un ticket qui porte des informations que tu ne veux pas transmettre, comme ton nom, les chiffres de ta carte bancaire ou un numéro de carte de fidélité.
 
 ### Tes coordonnées bancaires
 
@@ -96,6 +106,8 @@ Les visites d'une même journée sont distinguées par une empreinte calculée �
 | Permettre aux membres qui te doivent de l'argent de te rembourser par virement depuis leur banque (l'argent ne passe jamais par Braiz) | IBAN, nom du titulaire | Exécution du contrat |
 | Faire fonctionner le chat de groupe | Messages, réactions | Exécution du contrat |
 | Attribuer les trophées | Dépenses, règlements, messages | Exécution du contrat |
+| Lire un ticket que tu scannes | Photo du ticket et ce qui en est lu : enseigne, date, devise, total et, quand l'application le demande, détail des articles | Exécution du contrat |
+| Limiter le nombre de scans | Compteur des scans | Intérêt légitime : maîtriser le coût du service et éviter les abus |
 | T'envoyer des notifications | Jeton de notification, nom du groupe, nom de l'auteur et extrait du message | Exécution du contrat |
 | Corriger les bugs et sécuriser le service | Journaux d'erreurs | Intérêt légitime |
 | Mesurer la fréquentation du site et l'usage de la page d'installation | Statistiques de visite anonymes | Intérêt légitime |
@@ -128,8 +140,11 @@ Braiz s'appuie sur des prestataires techniques, appelés sous-traitants. Ils tra
 | **Expo**     | Compilation de l'application, mises à jour, acheminement des notifications | Jeton et contenu des notifications, identifiants d'installation, données techniques |
 | **Google**   | Notifications sur Android (Firebase Cloud Messaging), messagerie de l'adresse contact@getbraiz.com | Jeton et contenu des notifications, identifiant d'installation Firebase, version de l'application, données techniques ; messages que tu nous envoies |
 | **Vercel** | Hébergement du site getbraiz.com et mesure de sa fréquentation ; hébergement du logo affiché dans l'e-mail du code de connexion | Données techniques de visite (pages vues, localisation approximative, type d'appareil) ; adresse IP et données techniques quand ta messagerie affiche ce logo |
+| **Anthropic** (Anthropic Ireland, Limited) | Lecture des tickets scannés | Photo du ticket et ce qui en est lu |
 
 Resend, Apple, Expo, Google et Vercel sont établis aux États-Unis. Resend envoie les e-mails depuis l'Irlande, mais conserve ses données aux États-Unis. Ces transferts sont encadrés par les clauses contractuelles types de la Commission européenne ou, pour les entreprises qui y ont adhéré, par le cadre de protection des données entre l'Union européenne et les États-Unis (Data Privacy Framework).
+
+Pour le scan, le sous-traitant est Anthropic Ireland, Limited, établie en Irlande. La lecture des tickets se fait aux États-Unis, et Anthropic n'utilise pas ces photos pour entraîner ses modèles. L'accord de traitement des données d'Anthropic intègre les clauses contractuelles types de la Commission européenne. Il est public, sur https://www.anthropic.com/legal/data-processing-addendum.
 
 Tes données ne sont **ni vendues, ni louées, ni transmises à des tiers à des fins commerciales**.
 
@@ -157,6 +172,10 @@ Il y a une exception qu'il faut expliquer honnêtement : **les dépenses et les 
 
 **Les messages du chat** que tu as envoyés restent visibles par les membres du groupe, dissociés de ton identité.
 
+**La photo d'un ticket scanné** n'est pas conservée par Braiz. Anthropic la supprime, avec ce qui en a été lu, **sous trente jours**, sauf si elle doit les garder plus longtemps pour faire respecter ses règles d'utilisation ou pour obéir à la loi. Supprimer ton compte ne rappelle ni une photo déjà envoyée, ni ce qu'Anthropic en a lu : ils suivent ce même délai.
+
+**Le compteur des scans** est gardé trente jours, puis supprimé. Si tu supprimes ton compte avant, les lignes qui te concernent ne sont plus rattachées à ton identité.
+
 **Le jeton de notification** est supprimé des serveurs de Braiz quand tu te déconnectes de l'application sur ton téléphone, sauf dans les cas décrits plus haut (« Tes notifications »), et dans tous les cas quand tu supprimes ton compte. Sur Android, d'après sa documentation, Google supprime actuellement le jeton et l'identifiant d'installation après 270 jours d'inactivité.
 
 **Les e-mails de connexion** (codes, confirmations) sont conservés trente jours par notre prestataire d'envoi, puis supprimés.
@@ -173,7 +192,7 @@ Il y a une exception qu'il faut expliquer honnêtement : **les dépenses et les 
 
 Le règlement général sur la protection des données te donne les droits suivants :
 
-- **Accéder à tes données** - l'application propose, depuis ton profil, un export de ton profil, de tes groupes, de tes dépenses, de tes remboursements, de tes coordonnées bancaires et de tes appareils de notification. Le reste (notamment messages et réactions du chat, trophées, notifications reçues dans l'application, notes et photos de justificatifs des dépenses) t'est envoyé sur simple demande à **contact@getbraiz.com**
+- **Accéder à tes données** - l'application propose, depuis ton profil, un export de ton profil, de tes groupes, de tes dépenses, de tes remboursements, de tes coordonnées bancaires et de tes appareils de notification. Le reste (notamment messages et réactions du chat, trophées, notifications reçues dans l'application, notes et photos de justificatifs des dépenses, compteur des scans) t'est envoyé sur simple demande à **contact@getbraiz.com**
 - **Les corriger** - tu peux modifier ton nom et ta photo à tout moment, **ainsi que ton IBAN et le nom de son titulaire**
 - **Les faire effacer** - la suppression de compte est disponible depuis l'application, sous réserve de l'exception expliquée au point 7. **Tes coordonnées bancaires peuvent aussi être supprimées seules, depuis l'application.**
 - **Les récupérer dans un format lisible** - c'est l'objet de l'export, et de l'envoi sur demande pour le reste

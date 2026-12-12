@@ -1,6 +1,6 @@
 # Conditions générales d'utilisation - Braiz
 
-**Dernière mise à jour : 26 novembre 2026**
+**Dernière mise à jour : 13 décembre 2026**
 
 ---
 
@@ -18,7 +18,7 @@ L'éditeur de l'application est la société **BRAIZ**, société par actions si
 
 C'est le point le plus important de ce document, et il conditionne tout le reste.
 
-Braiz est actuellement distribuée à un **nombre limité de testeurs**, dans une version de pré-lancement. Concrètement :
+Braiz est actuellement distribuée à un **nombre limité de testeurs**, dans une version de pré-lancement. Cette phase de test est la **beta** de Braiz : sur le site et dans l'application, les deux expressions désignent la même période. Concrètement :
 
 - Le service peut être **interrompu** sans préavis
 - Des **fonctionnalités peuvent changer ou disparaître** d'une version à l'autre
@@ -40,6 +40,8 @@ Le service est fourni **gratuitement** pendant cette phase.
 **Braiz n'est pas partie aux dettes entre utilisateurs.** Les sommes que vous vous devez entre vous relèvent de vos relations personnelles. Braiz ne peut pas en garantir le paiement, n'intervient pas en cas de désaccord, et ne peut pas trancher un litige entre membres d'un groupe.
 
 **Les calculs sont un outil, pas une preuve.** Ils dépendent entièrement de l'exactitude de ce que les utilisateurs saisissent. Une dépense mal renseignée produit un solde faux. Vérifiez vos comptes.
+
+**Le scan de tickets peut se tromper.** Offert pendant la beta, il s'appuie sur un service de lecture automatique qui propose l'enseigne, la date, la devise, le total et, quand l'application le demande, le détail des articles : **c'est à toi de les relire avant d'enregistrer la dépense**. Une dépense enregistrée après un scan est une dépense que tu as saisie. Le nombre de scans est limité, et la fonction peut être suspendue ou retirée à tout moment.
 
 ---
 
@@ -111,7 +113,7 @@ Ces limitations ne s'appliquent pas en cas de faute lourde ou intentionnelle, ni
 
 L'application, son nom, son logo, ses illustrations et son code appartiennent à l'éditeur, à l'exception des composants tiers listés dans les [licences tierces](/licences-tierces), dont les icônes Phosphor reprises dans les médailles des trophées : ils restent la propriété de leurs titulaires et sont utilisés sous leur propre licence. Les marques et logos tiers, dont ceux d'Apple et de Google, appartiennent à leurs titulaires. Tu n'as pas le droit de copier, de modifier ni de réutiliser ce qui appartient à l'éditeur sans autorisation écrite.
 
-Les contenus que tu publies - descriptions, notes, photos, messages - restent tiens. Tu accordes à Braiz le droit de les stocker et de les afficher aux membres concernés, dans le seul but de faire fonctionner le service.
+Les contenus que tu ajoutes - descriptions, notes, photos, messages, y compris un ticket que tu scannes - restent tiens. Tu accordes à Braiz le droit de les stocker, de les afficher aux membres concernés et de les transmettre aux prestataires nécessaires, dans le seul but de faire fonctionner le service.
 
 ---
 
