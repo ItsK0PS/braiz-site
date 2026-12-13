@@ -1,12 +1,14 @@
 ---
-// Bientôt : le kit de l'organisateur (passation §6). Fonctions À VENIR :
-// formulation au conditionnel, aucun prix, aucune date, aucune promesse
-// ferme. Un seul achat débloquerait le kit pour tout le groupe.
+// Le kit de l'organisateur (passation §6). Le scan de ticket est ouvert,
+// offert pendant la beta (décision de Maël du 09/12) : ce qu'il fait déjà
+// est écrit au présent, le détail ligne par ligne reste au conditionnel.
+// Les autres fonctions sont À VENIR : conditionnel, aucun prix, aucune
+// date, aucune promesse ferme, ni sur l'après-beta.
 //
 // Le ticket est un décor (aria-hidden) : un faisceau lime le balaie (CSS,
 // transform seulement, en pause hors de l'écran) et les lignes se cochent.
 const features = [
-  { title: "Scan de ticket par IA", text: "Une photo du ticket, et chaque ligne serait détaillée pour être répartie entre les bonnes personnes." },
+  { title: "Scan de ticket par IA", badge: "Offert pendant la beta", text: "Une photo du ticket, et Braiz préremplit l'enseigne, la date et, pour un ticket en euros, le montant : il ne reste qu'à vérifier. Plus tard, chaque ligne pourrait être répartie entre les bonnes personnes." },
   { title: "Relances automatiques", text: "Braiz pourrait rappeler, avec tact, qui doit encore rembourser." },
   { title: "Bilan PDF", text: "Le récapitulatif du voyage ou de l'année, prêt à partager." },
 ];
@@ -23,12 +25,13 @@ const receipt = [
       <p class="kit__soon">Bientôt</p>
       <h2 class="kit__title" id="kit-title" data-split-title>Le kit de l'organisateur.</h2>
       <p class="kit__lead">
-        Pour les groupes qui organisent beaucoup, des outils en plus sont à
-        venir. Un seul achat débloquerait le kit pour tout le groupe.
+        Pour les groupes qui organisent beaucoup, des outils en plus, dont
+        le premier est déjà là. Un seul achat débloquerait le kit pour tout
+        le groupe.
       </p>
       <ul class="kit__list">
         {features.map((f) => (
-          <li data-kit-item><b>{f.title}</b>{f.text}</li>
+          <li data-kit-item><b>{f.title}{f.badge && <>{" "}<span class="kit__badge">{f.badge}</span></>}</b>{f.text}</li>
         ))}
       </ul>
       <p class="kit__price">Tarifs bientôt.</p>
@@ -88,6 +91,16 @@ const receipt = [
   .kit__list { list-style: none; margin: var(--s-6) 0 0; padding: 0; display: grid; gap: var(--s-4); }
   .kit__list li { display: grid; gap: 2px; padding-left: var(--s-5); border-left: 2px solid var(--outline); color: var(--muted); }
   .kit__list b { color: var(--cream); font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; }
+  .kit__badge {
+    display: inline-block;
+    margin-left: var(--s-2);
+    padding: 2px 10px;
+    border-radius: var(--r-pill);
+    box-shadow: inset 0 0 0 1.5px var(--outline);
+    font-size: 0.8rem;
+    font-weight: 600;
+    vertical-align: 0.15em;
+  }
   .kit__price { margin: var(--s-6) 0 0; font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; }
 
   .kit__visual { display: grid; justify-items: center; }
