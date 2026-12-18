@@ -45,8 +45,10 @@ const decode = (s: string) =>
 
 let html = page.rendered?.html ?? "";
 
-// Le Markdown d'Astro transforme « www.cnil.fr » en lien, ce que l'ancien
-// build ne faisait pas : on garde le texte brut, comme en production.
+// Le Markdown d'Astro transforme une adresse « www.… » écrite en clair en
+// lien http, ce que l'ancien build ne faisait pas : on garde le texte brut.
+// Un lien écrit en Markdown n'est pas touché (celui de la CNIL, en https
+// depuis le 17/12).
 html = html.replace(/<a href="http:\/\/(www\.[^"]+)">\1<\/a>/g, "$1");
 
 // Date de mise à jour : c'est le paragraphe du document lui-même, mis en

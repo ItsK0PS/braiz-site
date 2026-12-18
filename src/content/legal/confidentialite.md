@@ -1,6 +1,6 @@
 # Politique de confidentialité - Braiz
 
-**Dernière mise à jour : 13 décembre 2026**
+**Dernière mise à jour : 18 décembre 2026**
 
 Braiz est une application mobile qui permet de partager des dépenses entre amis et de suivre qui doit quoi à qui. Cette politique explique quelles données sont collectées, pourquoi, qui y a accès et combien de temps elles sont conservées.
 
@@ -45,7 +45,7 @@ Si tu choisis **« Masquer mon adresse e-mail »**, Apple ne communique pas ton 
 
 Quand tu ajoutes une dépense, tu peux **scanner un ticket de caisse** au lieu de taper le montant. Cette fonction est facultative : tu peux toujours tout saisir à la main.
 
-- **La photo du ticket** est envoyée à **Anthropic**, un service d'intelligence artificielle, qui la lit et renvoie l'enseigne, la date, la devise, le total et, quand l'application le demande, le détail des articles. L'enseigne, la date et, pour un ticket en euros, le total remplissent le formulaire : c'est à toi de les relire avant d'enregistrer la dépense. S'il est demandé, le détail des articles sert seulement à te proposer une répartition article par article : Braiz ne l'enregistre pas et ne garde que les parts que tu valides.
+- **La photo du ticket** est envoyée à **Anthropic**, un service d'intelligence artificielle, qui la lit et renvoie l'enseigne, la date, la devise, le total et, quand l'application le demande, le détail des articles. L'enseigne et la date remplissent le formulaire, avec le total pour un ticket en euros ou dont la devise n'a pas été lue (vérifie alors que c'est bien en euros). Pour un ticket dans une autre devise, l'application propose de convertir le total en euros au taux que tu indiques (elle reprend le dernier taux utilisé sur ton téléphone pour cette devise) ; ce taux reste sur ton téléphone, Braiz ne le reçoit pas. C'est à toi de relire le tout avant d'enregistrer la dépense. S'il est demandé, le détail des articles sert seulement à te proposer une répartition article par article : Braiz ne l'enregistre pas et ne garde que les parts que tu valides.
 - **Braiz ne garde pas cette photo sur ses serveurs** : elle passe par le serveur de Braiz sans y être enregistrée, ni dans la base, ni dans le stockage, ni dans les journaux techniques. Si tu veux un justificatif, ajoute toi-même une photo du ticket à la dépense.
 - **Un compteur des scans** sert à limiter leur nombre : pour chaque scan, la date et l'heure, le groupe, ton compte et son résultat (réussi ou non). Il ne contient ni l'image ni ce qui a été lu.
 
@@ -200,7 +200,7 @@ Le règlement général sur la protection des données te donne les droits suiva
 
 Pour exercer ces droits : **contact@getbraiz.com**. Une réponse te sera apportée dans un délai d'un mois.
 
-Si tu estimes que tes droits ne sont pas respectés, tu peux saisir la **CNIL** - Commission nationale de l'informatique et des libertés, 3 place de Fontenoy, 75007 Paris, ou www.cnil.fr.
+Si tu estimes que tes droits ne sont pas respectés, tu peux saisir la **CNIL** - Commission nationale de l'informatique et des libertés, 3 place de Fontenoy, 75007 Paris, ou [www.cnil.fr](https://www.cnil.fr).
 
 ---
 

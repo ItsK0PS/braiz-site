@@ -1,6 +1,6 @@
 # Mentions légales
 
-**Dernière mise à jour : 26 novembre 2026**
+**Dernière mise à jour : 18 décembre 2026**
 
 ## Éditeur du site et de l'application
 
@@ -8,6 +8,7 @@ Le site getbraiz.com et l'application mobile Braiz sont édités par la sociét�
 
 - Siège social : 6 rue d'Armaillé, 75017 Paris
 - RCS Paris 132 272 956
+- Téléphone : 07 43 70 44 56
 - Contact : **contact@getbraiz.com**
 
 Directeur de la publication : Maël Mercier, président
@@ -20,7 +21,11 @@ Directeur de la publication : Maël Mercier, président
 
 ## Hébergement des données de l'application
 
-Les données de l'application sont hébergées par **Supabase**, dont les modalités sont détaillées dans la [politique de confidentialité](/confidentialite).
+**Supabase Pte. Ltd.**  
+65 Chulia Street #38-02/03, OCBC Centre, Singapore 049513, Singapour  
+<https://supabase.com>
+
+Les données de l'application sont hébergées par Supabase, sur des serveurs situés à Londres (Royaume-Uni) ; les modalités sont détaillées dans la [politique de confidentialité](/confidentialite).
 
 ## Propriété intellectuelle
 
