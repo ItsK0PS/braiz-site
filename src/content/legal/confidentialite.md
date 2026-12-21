@@ -27,7 +27,7 @@ Braiz est actuellement distribuée à un nombre limité de testeurs, dans une ve
 - **Photo de profil** - si tu en ajoutes une, elle est facultative
 - **Date de création du compte**
 
-La connexion se fait par **code à usage unique envoyé par e-mail**, ou avec **Sign in with Apple**. Braiz ne stocke aucun mot de passe.
+La connexion se fait par **code à usage unique envoyé par e-mail**, ou avec **Sign in with Apple**. Tu n'as aucun mot de passe à créer ni à retenir.
 
 Quand tu te connectes avec Apple, Apple transmet à Braiz un **identifiant de compte propre à cette application**, ton **adresse e-mail** et, **à la première connexion uniquement**, ton **prénom et ton nom**. Apple ne transmet ton nom qu'une seule fois : Braiz l'enregistre alors comme nom d'affichage, et ne le redemande jamais.
 
