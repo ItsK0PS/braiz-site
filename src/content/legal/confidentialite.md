@@ -1,6 +1,6 @@
 # Politique de confidentialité - Braiz
 
-**Dernière mise à jour : 21 décembre 2026**
+**Dernière mise à jour : 29 décembre 2026**
 
 Braiz est une application mobile qui permet de partager des dépenses entre amis et de suivre qui doit quoi à qui. Cette politique explique quelles données sont collectées, pourquoi, qui y a accès et combien de temps elles sont conservées.
 
@@ -45,7 +45,7 @@ Si tu choisis **« Masquer mon adresse e-mail »**, Apple ne communique pas ton 
 
 Quand tu ajoutes une dépense, tu peux **scanner un ticket de caisse** au lieu de taper le montant. Cette fonction est facultative : tu peux toujours tout saisir à la main.
 
-- **La photo du ticket** est envoyée à **Anthropic**, un service d'intelligence artificielle, qui la lit et renvoie l'enseigne, la date, la devise, le total et, quand l'application le demande, le détail des articles. L'enseigne et la date remplissent le formulaire, avec le total pour un ticket en euros ou dont la devise n'a pas été lue (vérifie alors que c'est bien en euros). Pour un ticket dans une autre devise, l'application propose de convertir le total en euros au taux que tu indiques (elle reprend le dernier taux utilisé sur ton téléphone pour cette devise) ; ce taux reste sur ton téléphone, Braiz ne le reçoit pas. C'est à toi de relire le tout avant d'enregistrer la dépense. S'il est demandé, le détail des articles sert seulement à te proposer une répartition article par article : Braiz ne l'enregistre pas et ne garde que les parts que tu valides.
+- **La photo du ticket** est envoyée à **Anthropic**, un service d'intelligence artificielle, qui la lit et renvoie l'enseigne, la date, la devise, le total et, quand l'application le demande, le détail des articles. L'enseigne et la date remplissent le formulaire, avec le total. Si la devise n'a pas été lue, l'application garde celle affichée à l'écran et te demande de la vérifier. Pour un ticket dans une autre devise, l'application convertit le total en euros au taux de la Banque centrale européenne livré avec elle, dont elle affiche la date, ou au taux que tu indiques, qu'elle reprend ensuite pour cette devise. Le taux que tu indiques reste sur ton téléphone : Braiz ne le reçoit pas. L'application retient aussi sur ton téléphone la devise de ta dernière dépense dans chaque groupe, pour ouvrir la suivante dans la même devise ; ce réglage n'est pas envoyé à Braiz. C'est à toi de relire le tout avant d'enregistrer la dépense. S'il est demandé, le détail des articles sert seulement à te proposer une répartition article par article : Braiz ne l'enregistre pas et ne garde que les parts que tu valides.
 - **Braiz ne garde pas cette photo sur ses serveurs** : elle passe par le serveur de Braiz sans y être enregistrée, ni dans la base, ni dans le stockage, ni dans les journaux techniques. Si tu veux un justificatif, ajoute toi-même une photo du ticket à la dépense.
 - **Un compteur des scans** sert à limiter leur nombre : pour chaque scan, la date et l'heure, le groupe, ton compte et son résultat (réussi ou non). Il ne contient ni l'image ni ce qui a été lu.
 
