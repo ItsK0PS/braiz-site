@@ -1,6 +1,6 @@
 # Mentions légales
 
-**Dernière mise à jour : 18 décembre 2026**
+**Dernière mise à jour : 30 décembre 2026**
 
 ## Éditeur du site et de l'application
 
@@ -38,3 +38,5 @@ L'application Braiz est construite avec des composants tiers, utilisés sous leu
 ## Contact
 
 Pour toute question relative au site ou à l'application : **contact@getbraiz.com**
+
+Pour signaler un contenu illicite, la marche à suivre est au point 6 des [conditions d'utilisation](/cgu). Les points de contact et les langues acceptées sont au point 13.

@@ -1,6 +1,7 @@
 // Mesure d'audience sans cookies : Vercel Web Analytics.
 //
 // - Aucun cookie, aucun identifiant stocké sur l'appareil : pas de bandeau.
+//   Seul un refus est gardé dans le navigateur (mesure.ts).
 // - Le script est servi par getbraiz.com lui-même (/_vercel/insights), et
 //   seulement en production : ni en local, ni sur les aperçus Vercel.
 // - Chargé par Site.astro (accueil, /beta). Jamais sur /join : son adresse
@@ -12,6 +13,8 @@
 // Pour passer à un autre outil (Plausible, Umami), seul ce fichier change
 // (script et track()).
 
+import { mesureRefusee } from "./mesure.ts";
+
 type Data = Record<string, string>;
 declare global {
   interface Window {
@@ -21,8 +24,12 @@ declare global {
 }
 
 // Pages sans mesure : data-analytics="off" sur <html> (pages légales).
+// Refus : bouton de la politique de confidentialité (refus-mesure.ts). Le
+// script de mesure n'est alors pas chargé du tout.
 const PRODUCTION =
-  /(^|\.)getbraiz\.com$/.test(location.hostname) && document.documentElement.dataset.analytics !== "off";
+  /(^|\.)getbraiz\.com$/.test(location.hostname) &&
+  document.documentElement.dataset.analytics !== "off" &&
+  !mesureRefusee();
 
 // ⚠️ ÉVÉNEMENTS PERSONNALISÉS DÉSACTIVÉS. Offre Vercel Hobby : seules les
 // pages vues sont comptées (les événements personnalisés demandent l'offre

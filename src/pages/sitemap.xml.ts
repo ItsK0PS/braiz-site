@@ -4,7 +4,8 @@
 // - l'accueil et /beta, listées à la main dans PAGES ;
 // - les pages légales, lues dans la collection (src/content/legal) : un
 //   document légal est public par nature, il s'ajoute tout seul.
-// N'y sont pas, et ne doivent jamais y être : /join (pages d'invitation, en
+// N'y sont pas, et ne doivent jamais y être : les anciennes versions datées
+// d'un document légal (cgu-2026-12-13, en noindex), /join (pages d'invitation, en
 // noindex, dont l'adresse porte un jeton) et la page 404 (noindex).
 // Une nouvelle page publique s'ajoute à PAGES, à la main.
 //
@@ -17,7 +18,10 @@ const PAGES = ["/", "/beta"];
 
 export const GET: APIRoute = async ({ site }) => {
   if (!site) throw new Error("sitemap : « site » manque dans astro.config.mjs");
-  const legal = (await getCollection("legal")).map((page) => `/${page.id}`).sort();
+  const legal = (await getCollection("legal"))
+    .filter((page) => !/-\d{4}-\d{2}-\d{2}$/.test(page.id))
+    .map((page) => `/${page.id}`)
+    .sort();
   const urls = [...PAGES, ...legal].map((path) => new URL(path, site).href);
   const body =
     `<?xml version="1.0" encoding="UTF-8"?>\n` +

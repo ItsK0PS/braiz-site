@@ -1,6 +1,6 @@
 # Conditions générales d'utilisation - Braiz
 
-**Dernière mise à jour : 13 décembre 2026**
+**Dernière mise à jour : 30 décembre 2026**
 
 ---
 
@@ -18,10 +18,10 @@ L'éditeur de l'application est la société **BRAIZ**, société par actions si
 
 C'est le point le plus important de ce document, et il conditionne tout le reste.
 
-Braiz est actuellement distribuée à un **nombre limité de testeurs**, dans une version de pré-lancement. Cette phase de test est la **beta** de Braiz : sur le site et dans l'application, les deux expressions désignent la même période. Concrètement :
+Braiz est actuellement distribuée en **beta ouverte**, dans une version de pré-lancement. Cette phase de test est la **beta** de Braiz : sur le site et dans l'application, les deux expressions désignent la même période. Concrètement :
 
-- Le service peut être **interrompu** sans préavis
-- Des **fonctionnalités peuvent changer ou disparaître** d'une version à l'autre
+- Le service peut être **interrompu**, parfois sans que nous puissions prévenir
+- Des **fonctionnalités peuvent changer ou disparaître** d'une version à l'autre, pour améliorer le service, le sécuriser, maîtriser son coût ou respecter la loi ; nous te prévenons avant un changement important
 - Des **bugs sont attendus**, y compris des bugs affectant les calculs
 - Une **perte de données reste possible**
 
@@ -41,7 +41,9 @@ Le service est fourni **gratuitement** pendant cette phase.
 
 **Les calculs sont un outil, pas une preuve.** Ils dépendent entièrement de l'exactitude de ce que les utilisateurs saisissent. Une dépense mal renseignée produit un solde faux. Vérifiez vos comptes.
 
-**Le scan de tickets peut se tromper.** Offert pendant la beta, il s'appuie sur un service de lecture automatique qui propose l'enseigne, la date, la devise, le total et, quand l'application le demande, le détail des articles : **c'est à toi de les relire avant d'enregistrer la dépense**. Une dépense enregistrée après un scan est une dépense que tu as saisie. Le nombre de scans est limité, et la fonction peut être suspendue ou retirée à tout moment.
+**Le scan de tickets peut se tromper.** Offert pendant la beta, il s'appuie sur un service de lecture automatique qui propose l'enseigne, la date, la devise et le total : **c'est à toi de les relire avant d'enregistrer la dépense**. Pour certaines devises, comme le yen, le total n'est pas repris : tu le saisis toi-même. Une dépense enregistrée après un scan est une dépense que tu as saisie. Pendant la beta, le nombre de scans est limité, et la fonction peut être suspendue ou retirée, par exemple pour une raison de coût ou de sécurité.
+
+**Les taux de change sont indicatifs.** Pour une dépense dans une autre devise, l'application convertit le montant en euros. Pour les principales devises, elle propose un taux calculé à partir des taux de référence de la Banque centrale européenne, livré avec l'application et dont elle affiche la date : ce n'est pas un taux en temps réel. La Banque centrale européenne publie ces taux à titre d'information, et le taux appliqué par ta banque peut être différent. Tu peux indiquer le tien. Les soldes du groupe sont tenus en euros, au taux enregistré avec chaque dépense.
 
 ---
 
@@ -61,7 +63,7 @@ Tu peux supprimer ton compte à tout moment depuis l'application. Les modalités
 
 ## 5. Groupes et données partagées
 
-Quand tu rejoins un groupe, les autres membres voient ton nom, ta photo, tes dépenses dans ce groupe, tes soldes, tes messages et tes trophées.
+Quand tu rejoins un groupe, les autres membres voient ton nom, ta photo, tes dépenses dans ce groupe, tes soldes, tes messages et tes trophées, ainsi que ton IBAN et le nom de son titulaire si tu les as ajoutés.
 
 **N'ajoute à un groupe que des personnes que tu connais.** Un lien d'invitation permet à celui qui le détient de rejoindre le groupe et d'accéder à son contenu.
 
@@ -79,7 +81,20 @@ Sont interdits dans l'application, notamment dans le chat :
 - La publication d'informations personnelles d'un tiers sans son accord
 - Toute tentative de nuire au fonctionnement du service ou d'accéder à des données qui ne te sont pas destinées
 
-Un compte qui ne respecte pas ces règles peut être suspendu ou supprimé.
+**Signaler un contenu.** Toute personne, même sans compte, peut signaler un contenu qu'elle estime illicite ou contraire à ces règles, en écrivant à **contact@getbraiz.com** avec l'objet « Signalement ». Pour que le signalement puisse être traité, indique :
+
+- pourquoi tu estimes que ce contenu est illicite ou contraire aux règles
+- où il se trouve : nom du groupe, auteur, date, et si possible une capture d'écran
+- ton nom et ton adresse e-mail, sauf si le signalement concerne une infraction sexuelle sur un mineur
+- que tu penses de bonne foi que ces informations sont exactes et complètes
+
+Si tu nous as laissé tes coordonnées, nous accusons réception du signalement, puis nous t'informons de notre décision et des recours possibles.
+
+**Comment nous décidons.** Braiz ne surveille pas les conversations et n'utilise aucun outil automatique de modération. Chaque signalement est examiné par une personne. Selon la gravité, nous pouvons ne rien changer, retirer le contenu, ou suspendre ou supprimer le compte. Nous informons la personne concernée de la décision, de ses raisons, de la règle ou de la loi sur laquelle elle s'appuie et des recours possibles, sauf si nous n'avons pas ses coordonnées ou si la loi nous l'interdit.
+
+Quand la loi l'exige, par exemple si la vie ou la sécurité d'une personne est menacée, nous prévenons les autorités et leur transmettons les informations utiles.
+
+**Contester une décision.** L'auteur du contenu comme celui du signalement peuvent contester la décision en répondant à notre message. Ils peuvent aussi saisir la justice.
 
 Les trophées de l'application comportent une dimension humoristique et taquine, y compris des trophées peu flatteurs. Ils sont attribués automatiquement selon des règles de calcul, sans intervention humaine, et n'expriment aucun jugement sur les personnes.
 
@@ -87,25 +102,24 @@ Les trophées de l'application comportent une dimension humoristique et taquine,
 
 ## 7. Disponibilité du service
 
-Braiz s'efforce de maintenir le service accessible, sans y être tenu. L'application peut être indisponible pour maintenance, mise à jour, ou en raison d'une défaillance d'un prestataire technique.
+Nous faisons de notre mieux pour que le service reste accessible. L'application peut toutefois être indisponible pour maintenance, mise à jour, ou en raison d'une défaillance d'un prestataire technique.
 
-En phase de test, aucune garantie de disponibilité n'est donnée.
+La beta est une version de test : des interruptions sont à prévoir.
 
 ---
 
 ## 8. Responsabilité
 
-Braiz est fourni gratuitement, en l'état, dans une version de test.
+Braiz est fourni gratuitement, dans une version de test, avec les limites décrites aux points 2 et 3.
 
-L'éditeur ne peut être tenu responsable :
+L'éditeur répond de ses propres manquements, dans les conditions prévues par la loi. Il n'est pas responsable de ce qui ne dépend pas de lui :
 
 - Des **erreurs de calcul résultant de données mal saisies** par les utilisateurs
 - Des **désaccords ou litiges entre membres** d'un groupe
 - Du **non-remboursement** d'une somme due entre utilisateurs
-- D'une **perte de données** liée à un incident technique
-- De l'**indisponibilité** du service
+- D'un événement de **force majeure**
 
-Ces limitations ne s'appliquent pas en cas de faute lourde ou intentionnelle, ni dans les cas où la loi française interdit d'écarter la responsabilité - notamment en matière de dommages corporels.
+Rien dans ces conditions ne supprime ni ne réduit les droits que la loi te donne, notamment celui de demander réparation.
 
 ---
 
@@ -127,9 +141,14 @@ L'éditeur peut suspendre ou supprimer un compte qui ne respecte pas ces conditi
 
 ## 11. Modification des conditions
 
-Ces conditions peuvent évoluer, en particulier à mesure que l'application se développe. En cas de changement significatif, les utilisateurs seront informés dans l'application ou par e-mail.
+Ces conditions peuvent évoluer, en particulier à mesure que l'application se développe. La date de la version en vigueur figure en haut de ce document.
 
-La poursuite de l'utilisation après notification vaut acceptation des nouvelles conditions.
+- **Si tu crées ton compte après la mise en ligne d'une nouvelle version**, c'est elle qui s'applique.
+- **Si tu as déjà un compte**, nous te demandons ton accord, dans l'application ou par e-mail. Tant que tu n'as pas accepté, la version précédente reste valable pour toi. Si nous ne pouvons pas la maintenir, nous te prévenons par e-mail au moins trente jours avant de fermer ton compte, pour que tu aies le temps d'exporter tes données.
+
+Tu peux aussi supprimer ton compte à tout moment, sans frais.
+
+La version précédente reste consultable : [conditions du 13 décembre 2026](/cgu-2026-12-13).
 
 ---
 
@@ -139,10 +158,12 @@ Ces conditions sont soumises au **droit français**.
 
 En cas de différend, une solution amiable sera recherchée en priorité : écris à **contact@getbraiz.com**.
 
-À défaut d'accord, le litige relève des tribunaux français compétents. Si tu es consommateur, tu conserves le droit de saisir la juridiction de ton lieu de domicile, ainsi que la possibilité de recourir à un médiateur de la consommation.
+À défaut d'accord, le litige relève des tribunaux français compétents. Si tu es consommateur, tu conserves le droit de saisir la juridiction de ton lieu de domicile.
 
 ---
 
 ## 13. Contact
 
 **contact@getbraiz.com**
+
+Cette adresse est lue par une personne. C'est le point de contact unique de Braiz pour les utilisateurs, comme pour les autorités des États membres, la Commission européenne et le Comité européen des services numériques (articles 11 et 12 du règlement européen sur les services numériques). Tu peux nous écrire en français ou en anglais.
