@@ -6,6 +6,10 @@
 // (beta.ts ajoute .is-done ; sans script, pas de coche, rien ne manque).
 //
 // #block-android : ancre utilisée par /join, à garder telle quelle.
+//
+// Versions minimales : lues dans les binaires distribués (MinimumOSVersion de
+// l'iOS 0.2.0 (9) ; minSdk 24 et arm64-v8a seul de l'APK 0.2.0 (8)). À
+// revérifier à chaque nouveau build.
 import fs from "node:fs";
 import { APK_URL, TESTFLIGHT_STORE_URL } from "../../lib/links";
 
@@ -22,6 +26,7 @@ const TESTFLIGHT_URL = tfSource.match(/TESTFLIGHT_URL\s*=\s*"([^"]*)"/)?.[1] ?? 
     <!-- ============ iPhone ============ -->
     <div class="platform" id="steps-ios" data-platform="ios" data-panel="ios">
       <h2 class="platform__title">Sur iPhone, en trois étapes.</h2>
+      <p class="platform__lede">Il te faut un iPhone avec iOS&nbsp;16.4 ou une version plus récente.</p>
       <ol class="steps">
         <li class="step" data-step>
           <span class="step__num" aria-hidden="true">1<svg class="step__check" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" /><path d="M12 20.5l5.5 5.5L28.5 14" /></svg></span>
@@ -86,7 +91,7 @@ const TESTFLIGHT_URL = tfSource.match(/TESTFLIGHT_URL\s*=\s*"([^"]*)"/)?.[1] ?? 
     <!-- ============ Android ============ -->
     <div class="platform" id="block-android" data-platform="android" data-panel="android">
       <h2 class="platform__title">Sur Android, en quatre étapes.</h2>
-      <p class="platform__lede">Braiz n'est pas encore sur le Play Store : tu l'installes directement à partir de son fichier.</p>
+      <p class="platform__lede">Braiz n'est pas encore sur le Play Store : tu l'installes directement à partir de son fichier. Il te faut un téléphone 64&nbsp;bits avec Android&nbsp;7.0 ou une version plus récente.</p>
       <ol class="steps">
         <li class="step" data-step>
           <span class="step__num" aria-hidden="true">1<svg class="step__check" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" /><path d="M12 20.5l5.5 5.5L28.5 14" /></svg></span>
