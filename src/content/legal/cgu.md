@@ -84,7 +84,7 @@ Sont interdits dans l'application, notamment dans le chat :
 **Signaler un contenu.** Toute personne, même sans compte, peut signaler un contenu qu'elle estime illicite ou contraire à ces règles, en écrivant à **contact@getbraiz.com** avec l'objet « Signalement ». Pour que le signalement puisse être traité, indique :
 
 - pourquoi tu estimes que ce contenu est illicite ou contraire aux règles
-- où il se trouve : nom du groupe, auteur, date, et si possible une capture d'écran
+- où il se trouve : nom du groupe, auteur, date, et si possible une capture d'écran (jamais d'image sexuelle d'un mineur : indique seulement où elle se trouve)
 - ton nom et ton adresse e-mail, sauf si le signalement concerne une infraction sexuelle sur un mineur
 - que tu penses de bonne foi que ces informations sont exactes et complètes
 
