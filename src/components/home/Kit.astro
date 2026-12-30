@@ -2,13 +2,15 @@
 // Le kit de l'organisateur (passation §6). Le scan de ticket est ouvert,
 // offert pendant la beta (décision de Maël du 09/12) : ce qu'il fait déjà
 // est écrit au présent, le détail ligne par ligne reste au conditionnel.
+// « Le plus souvent » : l'app ne reprend pas le total des monnaies sans deux
+// décimales (yen, won…), et une monnaie que la BCE ne suit pas demande un taux.
 // Les autres fonctions sont À VENIR : conditionnel, aucun prix, aucune
 // date, aucune promesse ferme, ni sur l'après-beta.
 //
 // Le ticket est un décor (aria-hidden) : un faisceau lime le balaie (CSS,
 // transform seulement, en pause hors de l'écran) et les lignes se cochent.
 const features = [
-  { title: "Scan de ticket par IA", badge: "Offert pendant la beta", text: "Une photo du ticket, et Braiz préremplit l'enseigne, la date et, pour un ticket en euros, le montant : il ne reste qu'à vérifier. Plus tard, chaque ligne pourrait être répartie entre les bonnes personnes." },
+  { title: "Scan de ticket par IA", badge: "Offert pendant la beta", text: "Une photo du ticket, et Braiz préremplit l'enseigne, la date et, le plus souvent, le montant, converti en euros si le ticket est dans une autre devise : il ne reste qu'à vérifier. Plus tard, chaque ligne pourrait être répartie entre les bonnes personnes." },
   { title: "Relances automatiques", text: "Braiz pourrait rappeler, avec tact, qui doit encore rembourser." },
   { title: "Bilan PDF", text: "Le récapitulatif du voyage ou de l'année, prêt à partager." },
 ];
